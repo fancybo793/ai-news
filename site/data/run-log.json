@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-18",
-  "runAt": "2026-12-18T14:55:21+08:00",
-  "mode": "skip",
-  "candidates": 0,
-  "articlesFetched": 0,
+  "date": "2026-12-19",
+  "runAt": "2026-12-19T06:40:33+08:00",
+  "mode": "llm",
+  "candidates": 4,
+  "articlesFetched": 2,
   "sources": {
     "必应新闻·AI 副业 变现": 0,
     "谷歌新闻·AI 副业 变现": 0,
@@ -34,8 +34,8 @@
     "必应新闻·AI 工具 月入": 0,
     "谷歌新闻·AI 工具 月入": 0,
     "BingNews·AI side hustle income": 6,
-    "BingNews·free LLM API credits": 0,
-    "BingNews·creator AI monetization": 0,
+    "BingNews·free LLM API credits": 1,
+    "BingNews·creator AI monetization": 6,
     "网页搜索·site:bilibili.com AI 变现": 0,
     "网页搜索·site:bilibili.com AI 副业 教程": 0,
     "网页搜索·site:xiaohongshu.com AI 变现": 0,
@@ -43,7 +43,7 @@
     "网页搜索·site:douyin.com AI 赚钱": 0,
     "网页搜索·site:youtube.com AI side hustle": 0,
     "网页搜索·site:zhihu.com AI 变现 拆解": 0,
-    "网页搜索·AI 变现 案例 月入 拆解": 0,
+    "网页搜索·AI 变现 案例 月入 拆解": 1,
     "网页搜索·小红书 AI 副业 教程": 0,
     "网页搜索·抖音 AI 赚钱 方法": 0,
     "网页搜索·B站 AI 变现 教程": 0,
@@ -54,7 +54,7 @@
     "网页搜索·AI 提示词 售卖 收入": 0,
     "网页搜索·一人公司 AI 收入": 0,
     "网页搜索·大模型 免费 API 额度 领取": 0,
-    "网页搜索·免费 token 白嫖 教程": 0,
+    "网页搜索·免费 token 白嫖 教程": 2,
     "B站站内·AI变现": 0,
     "B站站内·AI副业": 0,
     "B站站内·AI赚钱": 0,
@@ -64,12 +64,18 @@
     "36氪": 0,
     "Hacker News": 3
   },
-  "note": "无新增候选",
+  "note": "mode=llm items=4 err=-",
   "error": "",
   "keyPresent": true,
   "keyLen": 49,
   "hasRequests": true,
   "hasFeedparser": true,
   "importNotes": [],
-  "llmTrace": []
+  "llmTrace": [
+    "key=49 money=1 others=3 batches=2 requests=True",
+    "batch[9-12 条，全部为] ok=1",
+    "filter[9-12 条，全] url_miss=0 bad=0 kept=1",
+    "batch[5-7 条，为 fr] ok=3",
+    "filter[5-7 条，为 ] url_miss=0 bad=0 kept=4"
+  ]
 }

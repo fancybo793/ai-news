@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-26",
-  "runAt": "2026-12-26T15:34:26+08:00",
-  "mode": "skip",
-  "candidates": 0,
+  "date": "2026-12-27",
+  "runAt": "2026-12-27T06:39:44+08:00",
+  "mode": "rule",
+  "candidates": 1,
   "articlesFetched": 0,
   "sources": {
     "必应新闻·AI 副业 变现": 0,
@@ -43,7 +43,7 @@
     "网页搜索·site:douyin.com AI 赚钱": 0,
     "网页搜索·site:youtube.com AI side hustle": 0,
     "网页搜索·site:zhihu.com AI 变现 拆解": 0,
-    "网页搜索·AI 变现 案例 月入 拆解": 0,
+    "网页搜索·AI 变现 案例 月入 拆解": 1,
     "网页搜索·小红书 AI 副业 教程": 0,
     "网页搜索·抖音 AI 赚钱 方法": 0,
     "网页搜索·B站 AI 变现 教程": 0,
@@ -54,7 +54,7 @@
     "网页搜索·AI 提示词 售卖 收入": 0,
     "网页搜索·一人公司 AI 收入": 0,
     "网页搜索·大模型 免费 API 额度 领取": 0,
-    "网页搜索·免费 token 白嫖 教程": 0,
+    "网页搜索·免费 token 白嫖 教程": 1,
     "B站站内·AI变现": 0,
     "B站站内·AI副业": 0,
     "B站站内·AI赚钱": 0,
@@ -64,12 +64,16 @@
     "36氪": 0,
     "Hacker News": 3
   },
-  "note": "无新增候选",
+  "note": "mode=rule items=1 err=有效条目过少(1)",
   "error": "",
   "keyPresent": true,
   "keyLen": 49,
   "hasRequests": true,
   "hasFeedparser": true,
   "importNotes": [],
-  "llmTrace": []
+  "llmTrace": [
+    "key=49 money=0 others=1 batches=1 requests=True",
+    "batch[5-7 条，为 fr] ok=1",
+    "filter[5-7 条，为 ] url_miss=0 bad=0 kept=1"
+  ]
 }
